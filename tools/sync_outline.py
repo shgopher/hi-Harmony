@@ -55,8 +55,9 @@ def clean_title(title):
 
 def slugify(title):
     title = clean_title(title)
-    title = re.sub(r"\s+", "-", title)
+    title = re.sub(r"[\s：:，,、/|（）()【】\[\]]+", "-", title)
     title = re.sub(r"[^\w\u4e00-\u9fff.-]", "", title)
+    title = re.sub(r"-{2,}", "-", title)
     return title.strip("-")
 
 

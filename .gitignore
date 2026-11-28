@@ -1,0 +1,7 @@
+cache/
+.DS_Store
+__pycache__/
+*.pyc
+
+# 私有资料，禁止提交
+_private/

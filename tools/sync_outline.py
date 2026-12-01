@@ -28,6 +28,7 @@ PART_DIRS = {
     "3B": "part3b",
     "3C": "part3c",
     "3D": "part3d",
+    "3E": "part3e",
     "第 4 部分": "part4",
     "第 5 部分": "part5",
     "附录": "appendix",
@@ -39,13 +40,14 @@ PART_TITLES = {
     "part3b": "3B 框架与核心能力",
     "part3c": "3C 工程与发布",
     "part3d": "3D 专题补全",
+    "part3e": "3E 连接与商业化",
     "part4": "第 4 部分 最佳实践",
     "part5": "第 5 部分 示例代码与实战",
     "appendix": "附录",
 }
 
-PART_RE = re.compile(r"^##\s+(第\s*[1-5]\s*部分|3[A-D]|附录)\b")
-CHAP_RE = re.compile(r"^###\s+((?:\d+[A-D]?\.\d+)|[A-E]\.)\s+(.+?)\s*$")
+PART_RE = re.compile(r"^##\s+(第\s*[1-5]\s*部分|3[A-E]|附录)\b")
+CHAP_RE = re.compile(r"^###\s+((?:\d+[A-E]?\.\d+)|[A-E]\.)\s+(.+?)\s*$")
 MARK_RE = re.compile(r"[●◐○]|【[^】]*】")
 
 

@@ -5,3 +5,6 @@ __pycache__/
 
 # 私有资料，禁止提交
 _private/
+
+# 官方样本只读镜像
+samples/

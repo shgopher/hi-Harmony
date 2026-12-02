@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "小游戏复刻工程：渲染性能 + 输入"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "方块守卫小游戏演示"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "方块守卫"
+    }
+  ]
+}

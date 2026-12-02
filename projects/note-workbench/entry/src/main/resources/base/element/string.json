@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "多端笔记/办公复刻工程"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "多端笔记演示"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Note Workbench"
+    },
+    {
+      "name": "reason_distributed",
+      "value": "用于在两台设备间同步当前文档内容"
+    }
+  ]
+}

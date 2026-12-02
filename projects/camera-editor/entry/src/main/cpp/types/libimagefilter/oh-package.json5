@@ -1,0 +1,6 @@
+{
+  "name": "libimagefilter.so",
+  "types": "./index.d.ts",
+  "version": "1.0.0",
+  "description": "C++ 滤镜模块：基于 OH_Filter 的灰度/提亮/反色"
+}

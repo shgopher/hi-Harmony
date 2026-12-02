@@ -1,0 +1,13 @@
+{
+  "modelVersion": "6.1.0",
+  "name": "camera-editor-demo",
+  "version": "1.0.0",
+  "description": "图形与 Native 复刻工程：相机预览 + 拍照 + 代理图编辑 + Canvas 水印 + C++ 滤镜",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hypium": "1.0.25"
+  }
+}

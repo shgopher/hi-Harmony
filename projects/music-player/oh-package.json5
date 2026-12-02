@@ -1,0 +1,13 @@
+{
+  "modelVersion": "6.1.0",
+  "name": "music-player-demo",
+  "version": "1.0.0",
+  "description": "媒体深水区复刻工程：AVPlayer + AVSession + 长时任务 + 歌词 + 音质切换",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hypium": "1.0.25"
+  }
+}

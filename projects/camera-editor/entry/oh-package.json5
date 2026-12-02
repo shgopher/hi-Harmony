@@ -1,0 +1,11 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "Camera editor demo entry module",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {
+    "libimagefilter.so": "file:./src/main/cpp/types/libimagefilter"
+  }
+}

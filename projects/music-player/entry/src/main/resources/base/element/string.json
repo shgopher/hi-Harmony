@@ -1,0 +1,28 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "媒体深水区复刻工程"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "音乐播放器演示"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Music Player"
+    },
+    {
+      "name": "reason_background",
+      "value": "锁屏或切到后台时继续播放当前音频"
+    },
+    {
+      "name": "quality_standard",
+      "value": "标准音质"
+    },
+    {
+      "name": "quality_hd",
+      "value": "高清音质"
+    }
+  ]
+}

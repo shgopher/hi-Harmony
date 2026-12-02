@@ -1,0 +1,13 @@
+{
+  "modelVersion": "6.1.0",
+  "name": "note-workbench-demo",
+  "version": "1.0.0",
+  "description": "多端笔记/办公复刻工程：断点分栏 + PC 多窗 + 快捷键 + 富文本 + 自动保存 + 接续 + 协同",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hypium": "1.0.25"
+  }
+}

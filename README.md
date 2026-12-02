@@ -5,6 +5,7 @@
 - 版本基线：HarmonyOS 7.0.0（API 26）
 - 结构：入门 → 设计 → 开发 → 最佳实践 → 示例代码
 - 样本：`samples/` 为 102 个官方 Codelab 仓库的代码层镜像（约 62 MB，不含图片资源）
+- 复刻工程：[`projects/`](projects/README.md) 存放第 5 部分的独立实战工程（如 `projects/music-player`，不对应 Project L，可直接用 DevEco 打开）
 - 开发部分：3A 语言与 UI / 3B 框架与能力 / 3C 工程与发布 / 3D 专题补全 / 3E 连接与商业化
 - 主线项目：Project L（匿名商用案例）
 - 范围：北向（HarmonyOS 应用层）；南向（系统应用/驱动/内核）不在本书范围
